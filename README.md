@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/mominahassan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:hassm4@mcmaster.ca"><img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="hassm4@mcmaster.ca"></a>
   <a href="https://YOUR-PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio"></a>
 </p>
 
@@ -43,12 +43,12 @@
 
 ---
 
-## 📊 GitHub Stats
+<!-- ## 📊 GitHub Stats--> 
 
-<p align="center">
+<!-- <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Momina-Hassan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Momina-Hassan&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
-</p>
+</p> -->
 
 <!-- <p align="center">
   <img src="https://streak-stats.demolab.com?user=Momina-Hassan&theme=tokyonight&hide_border=true" alt="GitHub streak">
