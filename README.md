@@ -13,12 +13,14 @@
 <img align="right" width="200" height="200" src="https://github.com/user-attachments/assets/77c5d916-1abd-444c-ac39-6ec68f18307a" alt="gif of my Octocats"></a>
 
 <div>
-  <p>
-    I'm in my third year of studying Computer Science at McMaster University. I'm super passionate about coding and have experience in backend, frontend, and hardware. I love tackling challenging problems, bringing my creative ideas to life, and expanding my skills.
+     <p> Computer Science @ McMaster University. </p>
+     <p> IT Architect & Software Engineer @ INTACT </p>
+     <p>  </p>
+     <p> I love tackling challenging problems, bringing my creative ideas to life, and expanding my skills.</p>
   </p>
 </div>
 
-When I’m not immersed in school assignments, you’ll often find me:
+You’ll often find me:
 - 👩🏽‍💻 Working on personal projects
 - 🎨 Lost in a painting session
 - 📚 Buried in the pages of a good novel
