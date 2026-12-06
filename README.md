@@ -13,8 +13,8 @@
 <img align="right" width="200" height="200" src="https://github.com/user-attachments/assets/77c5d916-1abd-444c-ac39-6ec68f18307a" alt="gif of my Octocats"></a>
 
 <div>
-     <h2> Computer Science @ McMaster University. </h2>
-     <h2> IT Architect & Software Engineer @ INTACT </h2>
+     <h4> Computer Science @ McMaster University. </h4>
+     <h4> IT Architect & Software Engineer @ INTACT </h4>
      <p>  </p>
      <p> I love tackling challenging problems, bringing my creative ideas to life, and expanding my skills.</p>
   </p>
